@@ -1,0 +1,1 @@
+{"name":"卡车账本 - 货车司机智能记账","short_name":"卡车账本","description":"面向货车司机的离线优先多轮语音/自然语言智能记账与维保台账","start_url":"./","display":"standalone","background_color":"#F5F7FA","theme_color":"#0F4C81","lang":"zh-CN","scope":"./","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
